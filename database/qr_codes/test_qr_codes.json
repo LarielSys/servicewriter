@@ -1,0 +1,116 @@
+{
+  "qr_codes": [
+    {
+      "qrId": "SW-001",
+      "userName": "Maria García",
+      "role": "service_writer",
+      "deviceId": "tablet-sw-01",
+      "active": true,
+      "createdDate": "2026-02-12",
+      "permissions": [
+        "view_customers",
+        "create_work_order",
+        "fill_intake_form",
+        "take_photos",
+        "request_parts",
+        "contact_customer",
+        "view_work_order_status",
+        "approve_upsells"
+      ]
+    },
+    {
+      "qrId": "MECH-001",
+      "userName": "Juan Rodriguez",
+      "role": "mechanic",
+      "deviceId": "tablet-mech-01",
+      "active": true,
+      "createdDate": "2026-02-12",
+      "permissions": [
+        "view_work_order",
+        "view_mechanical_sections",
+        "add_findings",
+        "take_photos",
+        "scan_parts",
+        "request_parts",
+        "add_observations",
+        "track_man_hours",
+        "pause_unpause_job"
+      ]
+    },
+    {
+      "qrId": "MECH-002",
+      "userName": "Carlos Mendoza",
+      "role": "mechanic",
+      "deviceId": "tablet-mech-02",
+      "active": true,
+      "createdDate": "2026-02-12",
+      "permissions": [
+        "view_work_order",
+        "view_mechanical_sections",
+        "add_findings",
+        "take_photos",
+        "scan_parts",
+        "request_parts",
+        "add_observations",
+        "track_man_hours",
+        "pause_unpause_job"
+      ]
+    },
+    {
+      "qrId": "BODY-001",
+      "userName": "Diego Torres",
+      "role": "body_shop",
+      "deviceId": "tablet-body-01",
+      "active": true,
+      "createdDate": "2026-02-12",
+      "permissions": [
+        "view_work_order",
+        "view_body_sections",
+        "add_findings",
+        "take_photos",
+        "scan_parts",
+        "request_materials",
+        "add_observations",
+        "track_man_hours",
+        "pause_unpause_job"
+      ]
+    },
+    {
+      "qrId": "PARTS-001",
+      "userName": "Angela Ruiz",
+      "role": "parts_supplies",
+      "deviceId": "tablet-parts-01",
+      "active": true,
+      "createdDate": "2026-02-12",
+      "permissions": [
+        "view_inventory",
+        "check_stock",
+        "scan_parts",
+        "fulfill_requests",
+        "update_inventory",
+        "view_work_orders",
+        "receive_shipments",
+        "manage_low_stock"
+      ]
+    },
+    {
+      "qrId": "ADMIN-001",
+      "userName": "Marco Lariel",
+      "role": "admin",
+      "deviceId": "admin-pc-01",
+      "active": true,
+      "createdDate": "2026-02-12",
+      "permissions": [
+        "view_all_work_orders",
+        "view_all_customers",
+        "view_all_parts",
+        "manage_users",
+        "manage_forms",
+        "view_admin_logs",
+        "manual_backup",
+        "system_configuration",
+        "override_permissions"
+      ]
+    }
+  ]
+}

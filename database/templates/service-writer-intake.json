@@ -1,0 +1,260 @@
+{
+  "formId": "service-writer-intake",
+  "version": "1.0",
+  "title": "Service Writer - Customer Intake Form",
+  "description": "Initial vehicle inspection and customer interview",
+  "sections": [
+    {
+      "id": "vehicle_info",
+      "title": "Vehicle Information",
+      "type": "form_section",
+      "fields": [
+        {
+          "id": "customer_name",
+          "label": "Customer Name",
+          "type": "text",
+          "required": true,
+          "placeholder": "Enter full name"
+        },
+        {
+          "id": "customer_phone",
+          "label": "Phone Number",
+          "type": "tel",
+          "required": true,
+          "placeholder": "Enter phone number"
+        },
+        {
+          "id": "customer_email",
+          "label": "Email",
+          "type": "email",
+          "required": false,
+          "placeholder": "Enter email address"
+        },
+        {
+          "id": "vehicle_make",
+          "label": "Vehicle Make",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g., Ford"
+        },
+        {
+          "id": "vehicle_model",
+          "label": "Vehicle Model",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g., F-150"
+        },
+        {
+          "id": "vehicle_year",
+          "label": "Year",
+          "type": "number",
+          "required": true,
+          "placeholder": "2024"
+        },
+        {
+          "id": "vehicle_vin",
+          "label": "VIN",
+          "type": "text",
+          "required": true,
+          "placeholder": "Vehicle Identification Number"
+        },
+        {
+          "id": "license_plate",
+          "label": "License Plate",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g., ABC1234"
+        },
+        {
+          "id": "mileage",
+          "label": "Mileage",
+          "type": "number",
+          "required": true,
+          "placeholder": "Current mileage"
+        }
+      ]
+    },
+    {
+      "id": "qc_checklist",
+      "title": "Control de Calidad (Quality Control Checklist)",
+      "type": "checklist",
+      "subsections": [
+        {
+          "id": "frente",
+          "title": "Frente (Front)",
+          "items": [
+            { "id": "parabrisa", "label": "Parabrisas" },
+            { "id": "limpiadores", "label": "Limpiadores" },
+            { "id": "rociador", "label": "Rociador" },
+            { "id": "faros", "label": "Faros" },
+            { "id": "faros_niebla", "label": "Faros de Niebla" },
+            { "id": "cuartos", "label": "Cuartos" },
+            { "id": "parrilla", "label": "Parrilla" },
+            { "id": "escudo", "label": "Escudo" },
+            { "id": "facia", "label": "Facia" },
+            { "id": "placa", "label": "Placa" },
+            { "id": "antena", "label": "Antena" }
+          ]
+        },
+        {
+          "id": "motor",
+          "title": "Motor (Engine)",
+          "items": [
+            { "id": "bateria", "label": "Batería" },
+            { "id": "tapon_aceite", "label": "Tapón de Aceite" },
+            { "id": "cables_bujias", "label": "Cables de Bujías" },
+            { "id": "ventilador", "label": "Ventilador" },
+            { "id": "bayoneta_aceite", "label": "Bayoneta Aceite" },
+            { "id": "carter_golpeado", "label": "Carter ¿Golpeado?" },
+            { "id": "claxon", "label": "Claxón" },
+            { "id": "bobinas", "label": "Bobinas" },
+            { "id": "bujias", "label": "Bujías" },
+            { "id": "banda", "label": "Banda" }
+          ]
+        },
+        {
+          "id": "interiores",
+          "title": "Interiores (Interior & Controls)",
+          "items": [
+            { "id": "volante", "label": "Volante" },
+            { "id": "espejo_retrovisor", "label": "Espejo Retrovisor" },
+            { "id": "viseras", "label": "Viseras" },
+            { "id": "luz_interiores", "label": "Luz Interiores" },
+            { "id": "encendedor", "label": "Encendedor" },
+            { "id": "asientos", "label": "Asientos" },
+            { "id": "vestiduras", "label": "Vestiduras" },
+            { "id": "cinturones", "label": "Cinturones" },
+            { "id": "botones_interiores", "label": "Botones Interiores" },
+            { "id": "tablero", "label": "Tablero" },
+            { "id": "tapetes_alfombras", "label": "Tapetes/Alfombras" },
+            { "id": "tapetes_plastico", "label": "Tapetes de Plástico" },
+            { "id": "radio", "label": "Radio" },
+            { "id": "bocinas", "label": "Bocinas" },
+            { "id": "guantera", "label": "Guantera" },
+            { "id": "gasolina_level", "label": "Gasolina" },
+            { "id": "accesorios_cargadores", "label": "Accesorios(Cargadores)" },
+            { "id": "toldo", "label": "Toldo" },
+            { "id": "manijas_puerta_interna", "label": "Manijas de Puerta Interna" },
+            { "id": "control_vidrio", "label": "Control de Vidrio" },
+            { "id": "control_puerta", "label": "Control Puerta" },
+            { "id": "switch", "label": "Switch" },
+            { "id": "llaveros", "label": "Llaveros" },
+            { "id": "alarma", "label": "Alarma" },
+            { "id": "ac", "label": "A/C" }
+          ]
+        },
+        {
+          "id": "calidad_interno",
+          "title": "Atrás - Calidad Interior (Rear - Interior Quality)",
+          "items": [
+            { "id": "atras_medallon", "label": "Medallón" },
+            { "id": "atras_limpiador", "label": "Limpiador" },
+            { "id": "atras_rociador", "label": "Rociador" },
+            { "id": "atras_calaveras", "label": "Calaveras" },
+            { "id": "atras_antena", "label": "Antena" },
+            { "id": "atras_emblema", "label": "Emblema" },
+            { "id": "atras_facia", "label": "Facia" },
+            { "id": "atras_placa", "label": "Placa" },
+            { "id": "atras_luz_placa", "label": "Luz Placa" },
+            { "id": "atras_tapon_tanque", "label": "Tapón Der Tanque" },
+            { "id": "atras_otros", "label": "Otros" }
+          ]
+        },
+        {
+          "id": "cajuela",
+          "title": "Cajuela (Trunk)",
+          "items": [
+            { "id": "alfombra", "label": "Alfombra" },
+            { "id": "llanta_refaccion", "label": "Llanta de Refacción" },
+            { "id": "extintor", "label": "Extintor" },
+            { "id": "herramienta", "label": "Herramienta" },
+            { "id": "gato", "label": "Gato" },
+            { "id": "senales", "label": "Señales" },
+            { "id": "equipo_sonido", "label": "Equipo de Sonido" },
+            { "id": "cierra_cajuela", "label": "¿Cierra Bien Cajuela?" }
+          ]
+        },
+        {
+          "id": "costados",
+          "title": "Costados - Llantas (Sides - Tires)",
+          "items": [
+            { "id": "molduras", "label": "Molduras" },
+            { "id": "tapones", "label": "Tapones" },
+            { "id": "rines", "label": "Rines" },
+            { "id": "llantas_estado", "label": "Llantas en Buen Estado" },
+            { "id": "espejo", "label": "Espejo" },
+            { "id": "direccionales", "label": "Direccionales" },
+            { "id": "manijas_puertas", "label": "Manijas Puertas" },
+            { "id": "otros_costados", "label": "Otros" },
+            { "id": "toldo_costado", "label": "Toldo" },
+            { "id": "quemacocos", "label": "Quemacocos" },
+            { "id": "birlo_seguridad", "label": "Birlo de Seguridad" },
+            { "id": "otros_costados_2", "label": "Otros" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vehicle_diagram",
+      "title": "Vehicle Diagram",
+      "type": "diagram",
+      "description": "Mark any damage, dents, or issues on the vehicle diagram"
+    },
+    {
+      "id": "observations",
+      "title": "Observations",
+      "type": "form_section",
+      "fields": [
+        {
+          "id": "service_writer_observations",
+          "label": "Service Writer Observations",
+          "type": "textarea",
+          "required": true,
+          "placeholder": "Enter your professional assessment of the vehicle condition",
+          "rows": 6
+        },
+        {
+          "id": "client_observations",
+          "label": "Client Observations",
+          "type": "textarea",
+          "required": true,
+          "placeholder": "Document what the customer says - what they see, hear, smell, experience",
+          "rows": 6
+        }
+      ]
+    },
+    {
+      "id": "photos",
+      "title": "Vehicle Photos",
+      "type": "photo_upload",
+      "maxPhotos": 20,
+      "description": "Take photos of vehicle condition for customer record"
+    },
+    {
+      "id": "department_routing",
+      "title": "Department Routing",
+      "type": "routing",
+      "fields": [
+        {
+          "id": "route_mechanic",
+          "label": "Send to Mechanic",
+          "type": "checkbox",
+          "description": "Engine, transmission, general mechanical work"
+        },
+        {
+          "id": "route_body_shop",
+          "label": "Send to Body Shop",
+          "type": "checkbox",
+          "description": "Paint, dents, collision damage, exterior work"
+        }
+      ]
+    },
+    {
+      "id": "signature",
+      "title": "Customer Signature",
+      "type": "signature",
+      "description": "Customer acknowledgment of intake form",
+      "required": true
+    }
+  ]
+}
